@@ -1,0 +1,251 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Inter", sans-serif;
+  height: 1000px;
+}
+
+:root {
+  --time-dueation: 0.2s;
+  --main-color: #ff6b00;
+}
+
+.w-fit {
+  width: fit-content;
+}
+
+.fw-bolder {
+  font-weight: 900;
+}
+.x-small {
+  font-size: 14px;
+}
+.xx-small {
+  font-size: 12px;
+}
+
+.cursor-p {
+  cursor: pointer;
+}
+.main-hover:hover {
+  color: var(--main-color) !important;
+}
+.main-hover {
+  transition: var(--time-dueation);
+  cursor: pointer;
+}
+.text-main {
+  color: var(--main-color);
+}
+
+.w-40 {
+  width: 40px;
+  border: 2px solid var(--main-color);
+}
+.p-2-5 {
+  padding: 0.75rem;
+}
+.bg-main {
+  background: linear-gradient(90deg, var(--main-color), #ff3d2e);
+}
+
+/*~ >========================================================> NAVBAR */
+.n-a-v {
+  box-shadow: 0px 1px 1px 0px rgb(212, 205, 205);
+}
+
+.navbar-toggler {
+  border: 0;
+}
+
+.navbar-toggler:focus {
+  outline: none;
+  border: 0;
+  box-shadow: none;
+}
+.nav-icon {
+  display: inline-block;
+  font-size: 1.2em;
+  vertical-align: middle;
+}
+/*~ >========================================================> HERO */
+.hero {
+  background-color: #fff9ed;
+  min-height: 100vh;
+}
+.bg-beig {
+  /* background-color: #fff9ed; */
+  background-color: #ffedd4;
+}
+.badge-top {
+  top: 20px;
+  left: 20px;
+}
+.badge-bottom {
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+}
+/*
+
+
+
+
+*/
+
+/*~ >========================================================> Technology Stack SECTION */
+.badge-easy {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.badge-italian {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.card-title {
+  font-size: clamp(11px, 1.8vw, 15px);
+}
+
+.section-title {
+  font-size: clamp(18px, 2.6vw, 28px);
+}
+.card-desc {
+  font-size: clamp(14px, 1.8vw, 18px);
+  width: 90%;
+}
+.action-icon {
+  font-size: clamp(14px, 1.6vw, 18px);
+}
+.action-box {
+  padding: clamp(6px, 1vw, 12px);
+  transition: var(--time-dueation);
+  cursor: pointer;
+}
+.action-box:hover {
+  background-color: #ffdbb3;
+}
+.num-box {
+  padding: clamp(6px, 1vw, 12px);
+}
+
+.step-item {
+  margin: clamp(15px, 3vw, 25px) 0;
+}
+
+.step-number {
+  padding: clamp(6px, 1.3vw, 10px) clamp(12px, 1.8vw, 16px);
+  font-size: clamp(18px, 2.5vw, 20px);
+}
+
+.step-text {
+  font-size: clamp(14px, 1.8vw, 16px);
+}
+.alert-color {
+  background-color: #fffbeb;
+}
+/*~ >========================================================> Technology Stack SECTION */
+/*
+
+*/
+
+.carousel-indicators {
+  position: absolute;
+  right: 0;
+  top: -30px;
+  bottom: auto;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin-right: 15%;
+  margin-bottom: 1rem;
+  margin-left: 15%;
+  background-color: transparent;
+  /* background-color: red; */
+  /* border-bottom: 2px rgb(219, 214, 214) solid; */
+  /* padding-bottom: 10px; */
+  width: 95%;
+  padding-inline: 15px;
+
+  margin-inline: auto;
+}
+.carousel-item {
+  position: relative;
+  display: none;
+  float: left;
+  width: 100%;
+  margin-right: -100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transition: none;
+}
+.carousel-indicators [data-bs-target] {
+  box-sizing: content-box;
+  flex: 0 1 auto;
+  /* width: 80px; */
+  width: 25%;
+  height: 3px;
+  padding: 0;
+  margin-right: 3px;
+  margin-left: 3px;
+  text-indent: 0;
+  cursor: pointer;
+  /* background-color: var(--bs-carousel-indicator-active-bg); */
+  background-color: transparent;
+  background-clip: padding-box;
+  border: 0;
+  border-top: 30px solid transparent; /** transpernt */
+  border-bottom: 5px solid transparent;
+  opacity: 1; /** 0 */
+  transition: 0s;
+  position: relative;
+}
+.carousel-indicators [data-bs-target] h3 {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translate(-50%, 0);
+  width: 100%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .carousel-indicators [data-bs-target] {
+    transition: none;
+  }
+}
+.carousel-indicators .active {
+  background-color: var(--main-color);
+}
+.carousel-indicators .active h3 {
+  color: var(--main-color);
+}
+.carousel-indicators h3:hover {
+  color: #364153;
+}
+.carousel-indicators h3 {
+  color: #6a7282;
+}
+
+/*  */
+.carousel-inner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.carousel-inner::after {
+  display: block;
+  clear: both;
+  content: "";
+}
+/*  */
+.h-400 {
+  min-height: 400px;
+  /* background-color: aqua; */
+  margin-bottom: 15px;
+}
+.h-300 {
+  height: 336px;
+}

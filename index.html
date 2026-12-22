@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--^ >============> GOOGLE-FONTS-"INTER" -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--^ >============> FONT-AWESOME -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!--^ >============> BOOTSRAP STYLES -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!--^ >============> MAIN STYLESHEET STYLES -->
+    <link rel="stylesheet" href="css/syle.css" />
+    <!--^ >============> MEDIA QUERY STYLESHEET STYLES -->
+    <link rel="stylesheet" href="css/media.css" />
+    <title>What's For Dinner</title>
+  </head>
+  <body>
+    <!--TODO >======================================================================================================>  NAVBAR -->
+    <nav
+      class="navbar navbar-expand-md n-a-v py-1 border border-bottom border-2"
+    >
+      <div class="container-fluid container-xl">
+        <div class="navbar-brand d-flex align-items-center gap-2">
+          <div
+            class="bg-main rounded-circle p-2-5 d-inline d-flex align-items-center"
+          >
+            <i class="fa-solid fa-utensils text-white fs-5"></i>
+          </div>
+          <div>
+            <h1 class="fs-4 fw-bold m-0">What's For Dinner</h1>
+            <p class="x-small fw-normal text-body-secondary m-0">
+              Your daily meal inspiration
+            </p>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class=""
+            ><i class="fa-solid fa-bars nav-icon main-hover"></i
+          ></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul
+            class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center pt-3"
+          >
+            <i
+              class="fa-solid fa-bookmark text-secondary fs-5 me-auto nav-item mb-2 l-h mb-3 ms-3 main-hover"
+            ></i>
+
+            <i
+              class="fa-solid fa-clock-rotate-left text-secondary fs-5 me-auto nav-item mb-2 l-h mb-3 ms-3 main-hover"
+            ></i>
+            <i
+              class="fa-solid fa-gear text-secondary fs-5 me-auto nav-item mb-2 l-h mb-3 ms-3 main-hover"
+            ></i>
+            <div
+              class="rounded-circle bg-info overflow-hidden w-40 me-auto nav-item mb-2 l-h mb-3 ms-3 cursor-p"
+            >
+              <img
+                src="images/avatar-1-CwUcGkzI.jpg"
+                alt=""
+                class="w-100 object-fit-contain"
+              />
+            </div>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!--TODO >======================================================================================================>  HERO SECTION -->
+    <section class="hero py-5">
+      <div class="container-fluid container-xl" id="recipeContainer">
+        <div class="p-3 p-xl-0">
+          <div class="row rounded-5 overflow-hidden">
+            <div class="position-relative col-12 col-lg-5 bg-danger p-0">
+              <div class="w-100 h-100">
+                <img
+                  src="images/photo-1509722747041-616f39b57569.avif"
+                  alt=""
+                  class="w-100 object-fit-cover h-100"
+                />
+              </div>
+              <div
+                class="bg-white w-fit position-absolute badge-top rounded-3 px-3 py-1"
+              >
+                <i class="fa-solid fa-star text-warning"></i>
+                <span class="fw-bold">4.5</span>
+                <p class="d-inline text-body-secondary x-small fw-normal m-0">
+                  (189 reviews)
+                </p>
+              </div>
+              <div
+                class="bg-white position-absolute badge-bottom rounded-3 py-3 px-3 px-md-5"
+              >
+                <div
+                  class="container-md mx-auto d-flex align-items-center gap-xl-4 gap-3 justify-content-between px-5 px-md-0"
+                >
+                  <div class="text-center">
+                    <i class="fa-solid fa-clock text-danger fs-3"></i>
+                    <p class="small fw-normal text-body-secondary m-0">
+                      Prep Time
+                    </p>
+                    <p class="fw-bold m-0">10 min</p>
+                  </div>
+                  <div class="text-center mx-3">
+                    <i class="fa-solid fa-fire text-danger fs-3"></i>
+                    <p class="small fw-normal text-body-secondary m-0">
+                      Cook Time
+                    </p>
+                    <p class="fw-bold m-0">5 min</p>
+                  </div>
+                  <div class="text-center">
+                    <i class="fa-solid fa-users text-primary fs-3"></i>
+                    <p class="small fw-normal text-body-secondary m-0">
+                      Servings
+                    </p>
+                    <p class="fw-bold m-0">2 people</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ~========================== -->
+
+            <div class="bg-white p-4 col-12 col-lg-7">
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="p-2">
+                  <div
+                    class="rounded-pill d-inline p-2 xx-small me-3 badge-easy fw-medium"
+                  >
+                    Easy
+                  </div>
+                  <div
+                    class="badge-italian rounded-pill d-inline p-2 xx-small fw-medium"
+                  >
+                    Italian
+                  </div>
+                  <h2 class="fw-bold mt-3 section-title">Caprese Sandwich</h2>
+                  <p class="text-body-secondary card-desc">
+                    Fresh Italian sandwich with mozzarella, tomato, and basil
+                  </p>
+                </div>
+                <div class="d-flex">
+                  <div class="bg-beig rounded-3 w-fit mx-2 action-box">
+                    <i class="fa-solid fa-bookmark text-main action-icon"></i>
+                  </div>
+                  <div class="bg-beig rounded-3 w-fit mx-2 action-box">
+                    <i
+                      class="fa-solid fa-share-nodes text-main action-icon"
+                    ></i>
+                  </div>
+                </div>
+              </div>
+              <!-- Example Code Start-->
+              <div id="carouselExampleIndicators" class="carousel slide mt-5">
+                <div class="carousel-indicators">
+                  <button
+                    type="button"
+                    data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide-to="0"
+                    class="active text-"
+                    aria-current="true"
+                    aria-label="Slide 1"
+                    fdprocessedid="l8hlz3"
+                  >
+                    <h3 class="text-center card-title">
+                      <i class="fa-solid fa-list-check"></i> Ingredients
+                    </h3>
+                  </button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide-to="1"
+                    aria-label="Slide 2"
+                    fdprocessedid="nc34w"
+                  >
+                    <h3 class="text-center card-title">
+                      <i class="fa-solid fa-book-open"></i> Instructions
+                    </h3>
+                  </button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide-to="2"
+                    aria-label="Slide 3"
+                    fdprocessedid="oso7ak"
+                  >
+                    <h3 class="text-center card-title">
+                      <i class="fa-solid fa-chart-pie"></i> Nutrition
+                    </h3>
+                  </button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide-to="3"
+                    aria-label="Slide 4"
+                    fdprocessedid="oso7ak"
+                  >
+                    <h3 class="text-center card-title">
+                      <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+                    </h3>
+                  </button>
+                </div>
+
+                <div class="carousel-inner">
+                  <div class="carousel-item active px-3 pt-3 h-400">
+                    <div
+                      class="pt-3 pb-4 border-top border-bottom border-1 border-secondary-subtle mb-3"
+                    >
+                      <div class="bg-beig rounded-4 p-3 my-3 h-300">
+                        <div class="mb-3">
+                          <div
+                            class="d-inline badge bg-main rounded-circle me-2"
+                          >
+                            1
+                          </div>
+                          <span class="text-body-secondary fw-normal fs-6"
+                            >ciabatta bread</span
+                          >
+                        </div>
+                        <div class="mb-3">
+                          <div
+                            class="d-inline badge bg-main rounded-circle me-2"
+                          >
+                            2
+                          </div>
+                          <span class="text-body-secondary fw-normal fs-6"
+                            >200g fresh mozzarella, sliced</span
+                          >
+                        </div>
+                        <div class="mb-3">
+                          <div
+                            class="d-inline badge bg-main rounded-circle me-2"
+                          >
+                            3
+                          </div>
+                          <span class="text-body-secondary fw-normal fs-6">
+                            2 large tomatoes, sliced</span
+                          >
+                        </div>
+                        <div class="mb-3">
+                          <div
+                            class="d-inline badge bg-main rounded-circle me-2"
+                          >
+                            4
+                          </div>
+                          <span class="text-body-secondary fw-normal fs-6">
+                            Fresh basil leaves</span
+                          >
+                        </div>
+                        <div class="mb-3">
+                          <div
+                            class="d-inline badge bg-main rounded-circle me-2"
+                          >
+                            5
+                          </div>
+                          <span class="text-body-secondary fw-normal fs-6"
+                            >3 tablespoons pesto</span
+                          >
+                        </div>
+                        <div class="mb-3">
+                          <div
+                            class="d-inline badge bg-main rounded-circle me-2"
+                          >
+                            6
+                          </div>
+                          <span class="text-body-secondary fw-normal fs-6"
+                            >2 tablespoons balsamic glaze</span
+                          >
+                        </div>
+                        <div class="mb-3">
+                          <div
+                            class="d-inline badge bg-main rounded-circle me-2"
+                          >
+                            7
+                          </div>
+                          <span class="text-body-secondary fw-normal fs-6"
+                            >Olive oil</span
+                          >
+                        </div>
+                        <div class="">
+                          <div
+                            class="d-inline badge bg-main rounded-circle me-2"
+                          >
+                            8
+                          </div>
+                          <span class="text-body-secondary fw-normal fs-6"
+                            >Salt and pepper
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item px-3 pt-3 h-400">
+                    <div
+                      class="pt-3 pb-4 border-top border-bottom border-1 border-secondary-subtle"
+                    >
+                      <div class="rounded-4 p-3 my-3 h-300 overflow-y-scroll">
+                        <div class="mb-3 d-flex align-items-center">
+                          <div
+                            class="bg-main rounded-3 me-3 text-white step-number fw-bold"
+                          >
+                            1
+                          </div>
+                          <span class="text-body-secondary fw-normal step-text"
+                            >Slice ciabatta bread in half horizontally.</span
+                          >
+                        </div>
+                        <div class="step-item d-flex align-items-center">
+                          <div
+                            class="bg-main rounded-3 me-3 text-white step-number fw-bold"
+                          >
+                            2
+                          </div>
+                          <span class="text-body-secondary fw-normal step-text"
+                            >Toast bread lightly until just crispy.</span
+                          >
+                        </div>
+                        <div class="step-item d-flex align-items-center">
+                          <div
+                            class="bg-main rounded-3 me-3 text-white step-number fw-bold"
+                          >
+                            3
+                          </div>
+                          <span class="text-body-secondary fw-normal step-text"
+                            >Spread pesto on both sides of bread.</span
+                          >
+                        </div>
+                        <div class="step-item d-flex align-items-center">
+                          <div
+                            class="bg-main rounded-3 me-3 text-white step-number fw-bold"
+                          >
+                            4
+                          </div>
+                          <span class="text-body-secondary fw-normal step-text"
+                            >Layer mozzarella slices, tomato slices, and fresh
+                            basil leaves.</span
+                          >
+                        </div>
+                        <div class="step-item d-flex align-items-center">
+                          <div
+                            class="bg-main rounded-3 me-3 text-white step-number fw-bold"
+                          >
+                            5
+                          </div>
+                          <span class="text-body-secondary fw-normal step-text"
+                            >Drizzle with olive oil and balsamic glaze. Season
+                            with salt and pepper.</span
+                          >
+                        </div>
+                        <div class="my-3 d-flex align-items-center">
+                          <div
+                            class="bg-main rounded-3 me-3 text-white step-number fw-bold"
+                          >
+                            6
+                          </div>
+                          <span class="text-body-secondary fw-normal step-text"
+                            >Close sandwich, cut in half, and serve
+                            immediately.</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item px-3 pt-3 h-400">
+                    <div
+                      class="pt-3 pb-4 border-top border-bottom border-1 border-secondary-subtle"
+                    >
+                      <div
+                        class="bg-white overflow-y-auto rounded-4 p-3 my-3 h-300"
+                      >
+                        <!--
+
+
+
+
+-->
+
+                        <div class="row">
+                          <!-- Calories -->
+                          <div class="col-12 col-lg-6 px-2 mb-4">
+                            <div
+                              class="d-flex justify-content-between align-items-center p-3 bg-light rounded-4"
+                            >
+                              <div class="d-flex align-items-center">
+                                <div
+                                  class="rounded-3 me-3 p-2 bg-warning-subtle text-warning"
+                                >
+                                  <i class="fa-solid fa-fire"></i>
+                                </div>
+                                <span>Calories</span>
+                              </div>
+                              <div>
+                                <span class="fw-bold h6">480 kcal</span>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Protein -->
+                          <div class="col-12 col-lg-6 px-2 mb-4">
+                            <div
+                              class="d-flex justify-content-between align-items-center p-3 bg-light rounded-4"
+                            >
+                              <div class="d-flex align-items-center">
+                                <div
+                                  class="rounded-3 me-3 p-2 bg-primary-subtle text-primary"
+                                >
+                                  <i class="fa-solid fa-dumbbell"></i>
+                                </div>
+                                <span>Protein</span>
+                              </div>
+                              <div>
+                                <span class="fw-bold h6">22g</span>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Carbohydrates -->
+                          <div class="col-12 col-lg-6 px-2 mb-4">
+                            <div
+                              class="d-flex justify-content-between align-items-center p-3 bg-light rounded-4"
+                            >
+                              <div class="d-flex align-items-center">
+                                <div
+                                  class="rounded-3 me-3 p-2 bg-warning-subtle text-warning"
+                                >
+                                  <i class="fa-solid fa-wheat-awn"></i>
+                                </div>
+                                <span>Carbohydrates</span>
+                              </div>
+                              <div>
+                                <span class="fw-bold h6">48g</span>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Fat -->
+                          <div class="col-12 col-lg-6 px-2 mb-4">
+                            <div
+                              class="d-flex justify-content-between align-items-center p-3 bg-light rounded-4"
+                            >
+                              <div class="d-flex align-items-center">
+                                <div
+                                  class="rounded-3 me-3 p-2 bg-danger-subtle text-danger"
+                                >
+                                  <i class="fa-solid fa-droplet"></i>
+                                </div>
+                                <span>Fat</span>
+                              </div>
+                              <div>
+                                <span class="fw-bold h6">22g</span>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Fiber -->
+                          <div class="col-12 col-lg-6 px-2 mb-4">
+                            <div
+                              class="d-flex justify-content-between align-items-center p-3 bg-light rounded-4"
+                            >
+                              <div class="d-flex align-items-center">
+                                <div
+                                  class="rounded-3 me-3 p-2 bg-success-subtle text-success"
+                                >
+                                  <i class="fa-solid fa-leaf"></i>
+                                </div>
+                                <span>Fiber</span>
+                              </div>
+                              <div>
+                                <span class="fw-bold h6">3g</span>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Sodium -->
+                          <div class="col-12 col-lg-6 px-2 mb-4">
+                            <div
+                              class="d-flex justify-content-between align-items-center p-3 bg-light rounded-4"
+                            >
+                              <div class="d-flex align-items-center">
+                                <div
+                                  class="rounded-3 me-3 p-2 bg-info-subtle text-info"
+                                >
+                                  <i class="fa-solid fa-cube"></i>
+                                </div>
+                                <span>Sodium</span>
+                              </div>
+                              <div>
+                                <span class="fw-bold h6">680mg</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <!--
+
+
+                        -->
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item px-3 pt-3 h-400">
+                    <div
+                      class="pt-3 pb-4 border-top border-bottom border-1 border-secondary-subtle"
+                    >
+                      <div class="rounded-4 p-3 my-3 h-300">
+                        <div
+                          class="p-3 mb-3 rounded-4 border-start border-4 border-warning alert-color"
+                        >
+                          <div class="d-flex align-items-center">
+                            <div
+                              class="rounded-circle bg-warning text-white d-flex align-items-center justify-content-center p-1 me-3"
+                            >
+                              <i class="fa-solid fa-check fs-6"></i>
+                            </div>
+
+                            <span class="step-text">
+                              Use ripe, in-season tomatoes for best flavor
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          class="p-3 mb-3 rounded-4 border-start border-4 border-warning alert-color"
+                        >
+                          <div class="d-flex align-items-center">
+                            <div
+                              class="rounded-circle bg-warning text-white d-flex align-items-center justify-content-center p-1 me-3"
+                            >
+                              <i class="fa-solid fa-check fs-6"></i>
+                            </div>
+
+                            <span class="step-text">
+                              Use ripe, in-season tomatoes for best flavor
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          class="p-3 mb-3 rounded-4 border-start border-4 border-warning alert-color"
+                        >
+                          <div class="d-flex align-items-center">
+                            <div
+                              class="rounded-circle bg-warning text-white d-flex align-items-center justify-content-center p-1 me-3"
+                            >
+                              <i class="fa-solid fa-check fs-6"></i>
+                            </div>
+
+                            <span class="step-text">
+                              Use ripe, in-season tomatoes for best flavor
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          class="p-3 mb-3 rounded-4 border-start border-4 border-warning alert-color"
+                        >
+                          <div class="d-flex align-items-center">
+                            <div
+                              class="rounded-circle bg-warning text-white d-flex align-items-center justify-content-center p-1 me-3"
+                            >
+                              <i class="fa-solid fa-check fs-6"></i>
+                            </div>
+
+                            <span class="step-text">
+                              Use ripe, in-season tomatoes for best flavor
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Example Code End -->
+              <button
+                class="bg-main text-white fs-6 border-0 px-3 py-2 rounded-3"
+                onclick="getRandomRecipe()"
+              >
+                <i class="fa-solid fa-arrows-rotate"></i> Try Anothor Recipe
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--
+
+
+
+-->
+
+    <!--* >=================> BOOTSTRAP JS  -->
+    <!--* >=================> BOOTSTRAP JS  -->
+    <!--* >=================> BOOTSTRAP JS  -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
